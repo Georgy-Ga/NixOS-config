@@ -58,7 +58,7 @@
           else "/home/${username}";
         stateVersion = "23.11"; # Please read the comment before changing.
         sessionVariables = {
-          EDITOR = "nvim";
+          EDITOR = "vim";
           BROWSER = browser;
           TERMINAL = terminal;
         };

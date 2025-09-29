@@ -75,7 +75,13 @@
   ExtensionSettings = {
     "*" = {
       blocked_install_message = "Addon is not added in the nix config";
-      installation_mode = "blocked";
+      installation_mode = "allowed";
+    };
+    "veepn-free-fast-security-vpn" = {
+      installation_mode = "force_installed";
+      install_url = "https://addons.mozilla.org/firefox/downloads/latest/veepn-free-fast-security-vpn/latest.xpi";
+      private_browsing = true;
+      default_area = "navbar";
     };
     "uBlock0@raymondhill.net" = {
       private_browsing = true;

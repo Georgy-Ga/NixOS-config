@@ -27,7 +27,7 @@
             modules-left = ["hyprland/workspaces" "cava"];
             # modules-center = ["clock" "custom/notification"];
             modules-center = ["idle_inhibitor" "clock"];
-            modules-right = ["custom/gpuinfo" "cpu" "memory" "backlight" "pulseaudio" "bluetooth" "network" "tray" "battery"];
+            modules-right = ["hyprland/language" "custom/gpuinfo" "cpu" "memory" "backlight" "pulseaudio" "bluetooth" "network" "tray" "battery"];
 
             "custom/notification" = {
               tooltip = false;
@@ -659,6 +659,11 @@
           #backlight-slider highlight {
           	min-width: 10px;
           	border-radius: 5px;
+          }
+          #language {
+            margin-right: 4px;
+            font-weight: bold;
+            font-size: 16px;
           }
         '';
       };
