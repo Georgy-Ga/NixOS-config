@@ -42,19 +42,12 @@
         github-desktop
         krita
         telegram-desktop
-        temurin-bin-17
-        javaPackages.openjfx17
         appimage-run
         kdePackages.kdenlive
-        pkgs.vscodium
+        steam-run
+        openjdk21
+        openjfx21
       ];
-
-      home.file.".bashrc".text = ''
-        # Java 17
-        alias java17="${pkgs.temurin-bin-17}/bin/java"
-        alias javac17="${pkgs.temurin-bin-17}/bin/javac"
-        export PATH=${pkgs.javaPackages.openjfx17}/bin:$PATH
-      '';
     })
   ];
 
